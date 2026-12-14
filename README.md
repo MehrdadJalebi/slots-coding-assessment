@@ -2,9 +2,11 @@
 
 A read-only dashboard for checking remaining terminal capacity and tracking reservation changes as they arrive. Built with Vue 3, TypeScript, Vuetify 3, and Vite.
 
+[View the live demo](https://slots-coding-assessment.vercel.app/)
+
 ![Daily terminal schedule with capacity badges, a day selector, and the latest live slot update](docs/dashboard.png)
 
-*Dashboard preview captured from the running app with sample data and simulated live updates in the default Europe/Berlin time zone.*
+_Dashboard preview captured from the running app with sample data and simulated live updates in the default Europe/Berlin time zone._
 
 ## Quick start
 
@@ -31,12 +33,12 @@ The browser connects directly to the challenge API because the dashboard uses a 
 
 ## Project structure
 
-| Area | Responsibility |
-| --- | --- |
-| `src/schedule/` | Payload validation, capacity updates, time-zone grouping, and summaries |
+| Area               | Responsibility                                                            |
+| ------------------ | ------------------------------------------------------------------------- |
+| `src/schedule/`    | Payload validation, capacity updates, time-zone grouping, and summaries   |
 | `src/composables/` | Data loading and stream lifecycle, formatting, navigation, and highlights |
-| `src/components/` | Responsive schedule, connection status, controls, and details dialog |
-| `tests/` | Vitest suites and a Chromium suite using controlled REST and SSE |
+| `src/components/`  | Responsive schedule, connection status, controls, and details dialog      |
+| `tests/`           | Vitest suites and a Chromium suite using controlled REST and SSE          |
 
 ## Verification
 
