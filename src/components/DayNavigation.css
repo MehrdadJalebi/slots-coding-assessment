@@ -1,0 +1,69 @@
+.desktop-days {
+  border: 1px solid var(--border);
+  padding: 0.8rem;
+}
+.desktop-days :deep(h2) {
+  padding: 0.45rem 0.6rem;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.day-list {
+  list-style: none;
+  padding: 0.45rem 0;
+}
+.day-button {
+  position: relative;
+  display: grid;
+  gap: 0.15rem;
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  padding: 0.5rem 1.4rem 0.5rem 0.6rem;
+  border-radius: 0.6rem;
+  text-align: start;
+  color: var(--navy);
+}
+.day-button:hover {
+  background: #f0f3f8;
+}
+.day-button[aria-pressed="true"] {
+  background: #e4ecf7;
+}
+.day-button:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: -2px;
+}
+.day-label {
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+.day-capacity {
+  color: #43536b;
+  font-size: 0.83rem;
+}
+.day-activity {
+  position: absolute;
+  inset-inline-end: 0.55rem;
+  align-self: center;
+  width: 0.43rem;
+  height: 0.43rem;
+  border-radius: 50%;
+  background: #067d7d;
+}
+.mobile-days {
+  display: none;
+}
+@media (max-width: 850px) {
+  .desktop-days {
+    display: none;
+  }
+  .mobile-days {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+  .mobile-days :deep(.v-select) {
+    flex: 1;
+  }
+}

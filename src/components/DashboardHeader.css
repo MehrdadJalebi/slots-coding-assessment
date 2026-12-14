@@ -1,0 +1,70 @@
+.topbar {
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+header, .brand, .header-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+header {
+  justify-content: space-between;
+}
+header {
+  min-height: 5rem;
+  padding-block: 0.8rem;
+}
+.brand {
+  flex-wrap: nowrap;
+}
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+.brand-logo {
+  width: clamp(5rem, 11vw, 8rem);
+  max-height: 2rem;
+}
+.brand :deep(h1) {
+  padding-left: 0.85rem;
+  border-left: 1px solid var(--border);
+}
+.header-tools {
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+}
+.header-tools :deep(.v-select) {
+  min-width: 8rem;
+}
+@media (max-width: 850px) {
+  .brand :deep(h1) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@media (max-width: 480px) {
+  .header-tools :deep(.v-select) {
+    min-width: 6rem;
+    max-width: 7rem;
+  }
+  .header-tools :deep(.v-field__input) {
+    padding-inline: 0.5rem;
+  }
+}
+@media (max-width: 480px) {
+  .header-tools {
+    flex: 1;
+    justify-content: flex-end;
+  }
+  .header-tools :deep(.v-select) {
+    flex: 1;
+    min-width: 0;
+  }
+}

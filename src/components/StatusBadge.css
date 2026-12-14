@@ -1,0 +1,32 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.status-badge {
+  color: var(--badge-text);
+  background: var(--badge-bg);
+  justify-self: start;
+  max-width: 100%;
+}
+.status-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 0.88rem;
+  height: 0.88rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  line-height: 1;
+}
+.v-chip.status-badge {
+  background: var(--badge-bg);
+  color: var(--badge-text);
+}
+.status-badge :deep(.status-icon) {
+  margin-right: 0.35rem;
+}

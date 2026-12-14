@@ -1,0 +1,148 @@
+:root {
+  font:
+    16px "Manrope Variable",
+    Manrope,
+    system-ui,
+    sans-serif;
+  color: #14005c;
+  background: #f7f7f7;
+  --navy: #14005c;
+  --aqua: #01e8e8;
+  --aqua-light: #e6ffff;
+  --muted: #625e73;
+  --border: #e6e3ec;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.shell {
+  max-width: 90rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+}
+main.shell {
+  padding-block: 1.4rem 3rem;
+}
+h1, h2, p {
+  margin: 0;
+}
+h1 {
+  font-size: 1.13rem;
+}
+h2 {
+  font-size: 1.5rem;
+}
+button, select {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 0.55rem;
+  background: white;
+  padding: 0.46rem 0.7rem;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid #087378;
+  outline-offset: 3px;
+}
+.empty {
+  margin-block: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  background: white;
+  padding: 0.9rem;
+}
+.slot {
+  text-align: left;
+  width: 100%;
+  position: relative;
+  isolation: isolate;
+}
+.slot[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px #087378;
+}
+[data-category="green"] {
+  --status-fill: #24784c;
+  --badge-bg: #e4f5ea;
+  --badge-text: #135638;
+}
+[data-category="yellow"] {
+  --status-fill: #c18200;
+  --badge-bg: #fff3cc;
+  --badge-text: #704600;
+}
+[data-category="red"] {
+  --status-fill: #ba3f38;
+  --badge-bg: #fde7e3;
+  --badge-text: #8d2924;
+}
+.change-flash {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: #9af4ed;
+  animation: slot-flash 2.1s ease-out both;
+}
+@keyframes slot-flash {
+  0%,
+  22% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .change-flash {
+    animation: none;
+    opacity: 0.45;
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.v-application {
+  font-family: "Manrope Variable", Manrope, system-ui, sans-serif;
+  color: var(--navy);
+}
+.v-btn {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 750;
+}
+.v-btn, .v-select {
+  min-width: 0;
+}
+.dashboard {
+  width: 100%;
+  padding-block: 1.4rem 3rem;
+}
+.slot.v-sheet {
+  border: 1px solid var(--border);
+  background: white;
+}
+.change-flash.jump-flash {
+  background: #ffe083;
+}
+.slot[data-jump] {
+  outline: 2px solid #876100;
+  outline-offset: -2px;
+}
+html {
+  scrollbar-gutter: stable;
+}

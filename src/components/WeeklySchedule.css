@@ -1,0 +1,63 @@
+.table-wrap {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  overflow: hidden;
+}
+.table-wrap {
+  overflow: auto;
+}
+.table-wrap :deep(table) {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+}
+.week-time-col {
+  width: 10rem;
+}
+.table-wrap :deep(th), .table-wrap :deep(td) {
+  padding: 0.55rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+.table-wrap :deep(th) {
+  overflow-wrap: anywhere;
+}
+.table-wrap :deep(td .slot + .slot) {
+  margin-top: 0.35rem;
+}
+.table-wrap :deep(td .slot small) {
+  display: block;
+  margin-block: 0.25rem;
+}
+.table-wrap :deep(table) {
+  min-width: var(--week-width);
+}
+.table-wrap {
+  --cell-inline: 0.8rem;
+  --cell-block: 0.65rem;
+}
+.table-wrap :deep(.v-table__wrapper) {
+  padding: 0.5rem 0.65rem 0.65rem;
+}
+.table-wrap.v-table :deep(.v-table__wrapper > table > :is(thead, tbody) > tr > :is(th, td)) {
+  padding: var(--cell-block) var(--cell-inline);
+  vertical-align: middle;
+}
+.table-wrap.v-table :deep(:is(th, td):first-child) {
+  padding-left: 1rem;
+}
+.table-wrap :deep(tbody .slot) {
+  padding: 0.65rem 0.75rem;
+}
+
+@container (max-width: 40rem) {
+  .table-wrap {
+    --cell-inline: 0.6rem;
+    --cell-block: 0.6rem;
+  }
+  .table-wrap :deep(.v-table__wrapper) {
+    padding-inline: 0.35rem;
+  }
+}
